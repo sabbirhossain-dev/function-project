@@ -42,7 +42,7 @@ function searchStudent(name) {
 
 addStudent("Sabbir", 90);
 addStudent("Hossain", 80);
-addStudent("Rima Hossain", 70);
+addStudent("Sabbir Hossain Rasel", 70);
 console.log("student name and marks : ", arr);
 
 console.log("total marks is = ", sumOfAll());
